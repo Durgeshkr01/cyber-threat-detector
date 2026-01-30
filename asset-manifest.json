@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/cyber-threat-detector/static/css/main.70843520.css",
+    "main.js": "/cyber-threat-detector/static/js/main.5009e2cb.js",
+    "index.html": "/cyber-threat-detector/index.html",
+    "main.70843520.css.map": "/cyber-threat-detector/static/css/main.70843520.css.map",
+    "main.5009e2cb.js.map": "/cyber-threat-detector/static/js/main.5009e2cb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.70843520.css",
+    "static/js/main.5009e2cb.js"
+  ]
+}
