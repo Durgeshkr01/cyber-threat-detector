@@ -1,0 +1,20 @@
+
+<svg width="512" height="512" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#6366f1;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#3b82f6;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="256" fill="url(#grad)"/>
+  <path d="M256 76.8 L399.36 138.24 L399.36 261.12 Q399.36 358.4 256 430.08 Q112.64 358.4 112.64 261.12 L112.64 138.24 Z" fill="white" opacity="0.95"/>
+  <path d="M256 117.76 L368.64 163.84 L368.64 261.12 Q368.64 337.92 256 394.24 Q143.36 337.92 143.36 261.12 L143.36 163.84 Z" fill="url(#grad2)"/>
+  <rect x="225.28" y="240.64" width="61.44" height="71.68" rx="7.68" fill="white"/>
+  <path d="M235.52 240.64 L235.52 209.92 Q235.52 189.44 256 189.44 Q276.48 189.44 276.48 209.92 L276.48 240.64" stroke="white" stroke-width="11.776" fill="none" stroke-linecap="round"/>
+  <circle cx="256" cy="271.36" r="7.68" fill="#6366f1"/>
+  <rect x="251.904" y="271.36" width="7.68" height="20.48" rx="2.048" fill="#6366f1"/>
+</svg>
