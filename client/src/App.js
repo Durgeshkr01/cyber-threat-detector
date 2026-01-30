@@ -14,7 +14,6 @@ import ThreatIntelligence from './components/ThreatIntelligence';
 import ExportReport from './components/ExportReport';
 import ManualScanPanel from './components/ManualScanPanel';
 import ThreatHistory from './components/ThreatHistory';
-import InstallPWA from './components/InstallPWA';
 import firebaseConfig from './config/firebase';
 import './App.css';
 
@@ -291,9 +290,6 @@ function App() {
       <footer className="app-footer">
         <p>Powered by Firebase, TensorFlow.js & React | Hackathon 2026</p>
       </footer>
-
-      {/* PWA Install Button */}
-      <InstallPWA />
     </div>
   );
 }
